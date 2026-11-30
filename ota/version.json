@@ -1,6 +1,6 @@
 {
-  "version": "0.22",
-  "bin_url": "https://raw.githubusercontent.com/eldad-levi/Ofer_Tests/main/ota/OFER6.1_field_v0.22.ino.bin",
-  "size": 508592,
-  "sha256": "b88194b1efd174a204d7fa81a3296ce7d6a743420d0725a87e6e7ef55ca663b4"
+  "version": "1.5.55",
+  "bin_url": "https://raw.githubusercontent.com/eldad-levi/Ofer6_Nir_Ezion_firmware/main/ota/OFER_6_Nir_Ezion_v1.5.55.ino.bin",
+  "size": 523312,
+  "sha256": "85b2de0c16053ca22dd112691b6e585b53ab33b79663fd3758f020a6f3d85ab6"
 }
